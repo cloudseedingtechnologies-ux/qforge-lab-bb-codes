@@ -1,0 +1,1282 @@
+[
+ {
+  "tag": "neg144Zc1m16w11",
+  "rc": 20,
+  "wall": 34.96,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 71724938
+ },
+ {
+  "tag": "neg144Xc1m53w11",
+  "rc": 20,
+  "wall": 0.67,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1216108
+ },
+ {
+  "tag": "neg144Zc1m55w11",
+  "rc": 20,
+  "wall": 0.18,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 328476
+ },
+ {
+  "tag": "neg144Zc1m49w11",
+  "rc": 20,
+  "wall": 1.04,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 2882281
+ },
+ {
+  "tag": "neg144Xc1m30w11",
+  "rc": 20,
+  "wall": 0.64,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1309569
+ },
+ {
+  "tag": "neg144Zc1m6w11",
+  "rc": 20,
+  "wall": 7.7,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 13012831
+ },
+ {
+  "tag": "neg144Zc2m14w11",
+  "rc": 20,
+  "wall": 0.04,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 20793
+ },
+ {
+  "tag": "neg144Zc1m20w11",
+  "rc": 20,
+  "wall": 6.38,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 9696391
+ },
+ {
+  "tag": "neg144Zc1m52w11",
+  "rc": 20,
+  "wall": 1.57,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 2833049
+ },
+ {
+  "tag": "neg144Zc1m0w11",
+  "rc": 20,
+  "wall": 280.39,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 582257058
+ },
+ {
+  "tag": "neg144Xc1m22w11",
+  "rc": 20,
+  "wall": 1.27,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 3135552
+ },
+ {
+  "tag": "neg144Xc1m35w11",
+  "rc": 20,
+  "wall": 2.22,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 4055169
+ },
+ {
+  "tag": "neg144Xc2m8w11",
+  "rc": 20,
+  "wall": 0.08,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 21488
+ },
+ {
+  "tag": "neg144Zc1m51w11",
+  "rc": 20,
+  "wall": 0.63,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1186251
+ },
+ {
+  "tag": "neg144Xc1m8w11",
+  "rc": 20,
+  "wall": 36.21,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 70718163
+ },
+ {
+  "tag": "neg144Zc2m11w11",
+  "rc": 20,
+  "wall": 0.03,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 18402
+ },
+ {
+  "tag": "neg144Zc1m48w11",
+  "rc": 20,
+  "wall": 7.29,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 12080204
+ },
+ {
+  "tag": "neg144Xc1m33w11",
+  "rc": 20,
+  "wall": 6.95,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 11174542
+ },
+ {
+  "tag": "neg144Zc1m27w11",
+  "rc": 20,
+  "wall": 0.47,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 998553
+ },
+ {
+  "tag": "neg144Zc2m0w11",
+  "rc": 20,
+  "wall": 0.09,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 312869
+ },
+ {
+  "tag": "neg144Xc1m14w11",
+  "rc": 20,
+  "wall": 1.44,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 3274702
+ },
+ {
+  "tag": "neg144Zc1m32w11",
+  "rc": 20,
+  "wall": 48.74,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 92373598
+ },
+ {
+  "tag": "neg144Xc2m7w11",
+  "rc": 20,
+  "wall": 0.04,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 17820
+ },
+ {
+  "tag": "neg144Zc1m37w11",
+  "rc": 20,
+  "wall": 1.57,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 2934750
+ },
+ {
+  "tag": "neg144Xc1m20w11",
+  "rc": 20,
+  "wall": 6.67,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 12972231
+ },
+ {
+  "tag": "neg144Zc1m35w11",
+  "rc": 20,
+  "wall": 1.38,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 2697172
+ },
+ {
+  "tag": "neg144Xc1m63w11",
+  "rc": 20,
+  "wall": 0.07,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 124142
+ },
+ {
+  "tag": "neg144Xc1m34w11",
+  "rc": 20,
+  "wall": 9.53,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 19098379
+ },
+ {
+  "tag": "neg144Xc2m6w11",
+  "rc": 20,
+  "wall": 0.04,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 94676
+ },
+ {
+  "tag": "neg144Xc1m10w11",
+  "rc": 20,
+  "wall": 5.92,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 12397713
+ },
+ {
+  "tag": "neg144Zc1m2w11",
+  "rc": 20,
+  "wall": 41.8,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 81082588
+ },
+ {
+  "tag": "neg144Xc1m23w11",
+  "rc": 20,
+  "wall": 0.69,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1255630
+ },
+ {
+  "tag": "neg144Zc1m33w11",
+  "rc": 20,
+  "wall": 5.56,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 10956376
+ },
+ {
+  "tag": "neg144Zc1m25w11",
+  "rc": 20,
+  "wall": 0.79,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 2342129
+ },
+ {
+  "tag": "neg144Xc1m37w11",
+  "rc": 20,
+  "wall": 1.73,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 2822469
+ },
+ {
+  "tag": "neg144Xc1m0w11",
+  "rc": 20,
+  "wall": 267.5,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 662620292
+ },
+ {
+  "tag": "neg144Zc1m50w11",
+  "rc": 20,
+  "wall": 1.61,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 2822682
+ },
+ {
+  "tag": "neg144Xc1m40w11",
+  "rc": 20,
+  "wall": 10.64,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 17894618
+ },
+ {
+  "tag": "neg144Zc2m2w11",
+  "rc": 20,
+  "wall": 0.06,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 111328
+ },
+ {
+  "tag": "neg144Xc1m12w11",
+  "rc": 20,
+  "wall": 7.41,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 15205992
+ },
+ {
+  "tag": "neg144Xc1m29w11",
+  "rc": 20,
+  "wall": 0.44,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1127857
+ },
+ {
+  "tag": "neg144Xc1m45w11",
+  "rc": 20,
+  "wall": 0.61,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1242645
+ },
+ {
+  "tag": "neg144Xc1m32w11",
+  "rc": 20,
+  "wall": 27.49,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 87566489
+ },
+ {
+  "tag": "neg144Xc1m5w11",
+  "rc": 20,
+  "wall": 4.06,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 8684710
+ },
+ {
+  "tag": "neg144Zc1m29w11",
+  "rc": 20,
+  "wall": 0.44,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1085266
+ },
+ {
+  "tag": "neg144Zc1m1w11",
+  "rc": 20,
+  "wall": 24.24,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 81081433
+ },
+ {
+  "tag": "neg144Xc2m2w11",
+  "rc": 20,
+  "wall": 0.03,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 22806
+ },
+ {
+  "tag": "neg144Zc1m60w11",
+  "rc": 20,
+  "wall": 0.36,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1465695
+ },
+ {
+  "tag": "neg144Xc1m36w11",
+  "rc": 20,
+  "wall": 3.1,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 10668747
+ },
+ {
+  "tag": "neg144Zc1m45w11",
+  "rc": 20,
+  "wall": 0.35,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1186305
+ },
+ {
+  "tag": "neg144Xc2m11w11",
+  "rc": 20,
+  "wall": 0.04,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 23780
+ },
+ {
+  "tag": "neg144Zc1m28w11",
+  "rc": 20,
+  "wall": 0.95,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 2371997
+ },
+ {
+  "tag": "neg144Zc2m5w11",
+  "rc": 20,
+  "wall": 0.11,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 108577
+ },
+ {
+  "tag": "neg144Xc1m4w11",
+  "rc": 20,
+  "wall": 25.77,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 61952205
+ },
+ {
+  "tag": "neg144Zc1m41w11",
+  "rc": 20,
+  "wall": 1.69,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 2867111
+ },
+ {
+  "tag": "neg144Zc2m12w11",
+  "rc": 20,
+  "wall": 0.03,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 99362
+ },
+ {
+  "tag": "neg144Xc1m62w11",
+  "rc": 20,
+  "wall": 0.15,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 443257
+ },
+ {
+  "tag": "neg144Xc1m17w11",
+  "rc": 20,
+  "wall": 10.43,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 19672440
+ },
+ {
+  "tag": "neg144Zc1m3w11",
+  "rc": 20,
+  "wall": 2.39,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 8572746
+ },
+ {
+  "tag": "neg144Zc1m4w11",
+  "rc": 20,
+  "wall": 39.68,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 124965769
+ },
+ {
+  "tag": "neg144Zc1m42w11",
+  "rc": 20,
+  "wall": 0.85,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 2852747
+ },
+ {
+  "tag": "neg144Xc1m43w11",
+  "rc": 20,
+  "wall": 0.34,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1281703
+ },
+ {
+  "tag": "neg144Xc1m47w11",
+  "rc": 20,
+  "wall": 0.22,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 561637
+ },
+ {
+  "tag": "neg144Xc1m51w11",
+  "rc": 20,
+  "wall": 0.56,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1428208
+ },
+ {
+  "tag": "neg144Xc1m52w11",
+  "rc": 20,
+  "wall": 1.19,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 3541074
+ },
+ {
+  "tag": "neg144Xc2m1w11",
+  "rc": 20,
+  "wall": 0.03,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 106689
+ },
+ {
+  "tag": "neg144Xc1m18w11",
+  "rc": 20,
+  "wall": 3.34,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 9806202
+ },
+ {
+  "tag": "neg144Xc1m25w11",
+  "rc": 20,
+  "wall": 0.95,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 2747348
+ },
+ {
+  "tag": "neg144Zc1m44w11",
+  "rc": 20,
+  "wall": 0.95,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 2969567
+ },
+ {
+  "tag": "neg144Xc1m3w11",
+  "rc": 20,
+  "wall": 4.98,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 14503226
+ },
+ {
+  "tag": "neg144Xc1m55w11",
+  "rc": 20,
+  "wall": 0.09,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 378326
+ },
+ {
+  "tag": "neg144Xc1m44w11",
+  "rc": 20,
+  "wall": 1.57,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 5033805
+ },
+ {
+  "tag": "neg144Xc2m15w11",
+  "rc": 20,
+  "wall": 0.02,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 20679
+ },
+ {
+  "tag": "neg144Zc1m5w11",
+  "rc": 20,
+  "wall": 2.89,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 8948224
+ },
+ {
+  "tag": "neg144Xc1m60w11",
+  "rc": 20,
+  "wall": 0.57,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1375340
+ },
+ {
+  "tag": "neg144Zc1m62w11",
+  "rc": 20,
+  "wall": 0.12,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 302876
+ },
+ {
+  "tag": "neg144Zc1m19w11",
+  "rc": 20,
+  "wall": 0.76,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 2344842
+ },
+ {
+  "tag": "neg144Xc1m6w11",
+  "rc": 20,
+  "wall": 5.63,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 12618957
+ },
+ {
+  "tag": "neg144Zc1m21w11",
+  "rc": 20,
+  "wall": 1.14,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 2765580
+ },
+ {
+  "tag": "neg144Zc1m53w11",
+  "rc": 20,
+  "wall": 0.35,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1215767
+ },
+ {
+  "tag": "neg144Zc2m1w11",
+  "rc": 20,
+  "wall": 0.04,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 145494
+ },
+ {
+  "tag": "neg144Xc1m56w11",
+  "rc": 20,
+  "wall": 1.67,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 4053274
+ },
+ {
+  "tag": "neg144Xc2m3w11",
+  "rc": 20,
+  "wall": 0.06,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 103667
+ },
+ {
+  "tag": "neg144Zc2m13w11",
+  "rc": 20,
+  "wall": 0.02,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 20220
+ },
+ {
+  "tag": "neg144Xc1m48w11",
+  "rc": 20,
+  "wall": 4.53,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 11819116
+ },
+ {
+  "tag": "neg144Xc2m10w11",
+  "rc": 20,
+  "wall": 0.03,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 93702
+ },
+ {
+  "tag": "neg144Zc1m43w11",
+  "rc": 20,
+  "wall": 0.44,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1010059
+ },
+ {
+  "tag": "neg144Xc1m26w11",
+  "rc": 20,
+  "wall": 0.62,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 3054647
+ },
+ {
+  "tag": "neg144Zc2m3w11",
+  "rc": 20,
+  "wall": 0.03,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 99443
+ },
+ {
+  "tag": "neg144Xc1m16w11",
+  "rc": 20,
+  "wall": 36.44,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 107071503
+ },
+ {
+  "tag": "neg144Xc1m38w11",
+  "rc": 20,
+  "wall": 1.56,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 4223927
+ },
+ {
+  "tag": "neg144Zc1m10w11",
+  "rc": 20,
+  "wall": 3.36,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 10681803
+ },
+ {
+  "tag": "neg144Xc1m15w11",
+  "rc": 20,
+  "wall": 0.65,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1626924
+ },
+ {
+  "tag": "neg144Xc1m9w11",
+  "rc": 20,
+  "wall": 3.78,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 10018677
+ },
+ {
+  "tag": "neg144Xc1m41w11",
+  "rc": 20,
+  "wall": 1.45,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 3171068
+ },
+ {
+  "tag": "neg144Xc1m58w11",
+  "rc": 20,
+  "wall": 0.59,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1311602
+ },
+ {
+  "tag": "neg144Xc2m14w11",
+  "rc": 20,
+  "wall": 0.02,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 17779
+ },
+ {
+  "tag": "neg144Zc1m46w11",
+  "rc": 20,
+  "wall": 0.51,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1250747
+ },
+ {
+  "tag": "neg144Zc1m58w11",
+  "rc": 20,
+  "wall": 0.51,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1177730
+ },
+ {
+  "tag": "neg144Xc1m39w11",
+  "rc": 20,
+  "wall": 0.32,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1517894
+ },
+ {
+  "tag": "neg144Zc1m59w11",
+  "rc": 20,
+  "wall": 0.16,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 303795
+ },
+ {
+  "tag": "neg144Zc1m40w11",
+  "rc": 20,
+  "wall": 5.8,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 15788928
+ },
+ {
+  "tag": "neg144Xc1m19w11",
+  "rc": 20,
+  "wall": 1.18,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 3397098
+ },
+ {
+  "tag": "neg144Xc2m4w11",
+  "rc": 20,
+  "wall": 0.02,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 23265
+ },
+ {
+  "tag": "neg144Zc2m4w11",
+  "rc": 20,
+  "wall": 0.05,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 143048
+ },
+ {
+  "tag": "neg144Xc1m42w11",
+  "rc": 20,
+  "wall": 1.64,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 4509202
+ },
+ {
+  "tag": "neg144Zc1m63w11",
+  "rc": 20,
+  "wall": 0.05,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 96432
+ },
+ {
+  "tag": "neg144Zc1m26w11",
+  "rc": 20,
+  "wall": 0.9,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 3042376
+ },
+ {
+  "tag": "neg144Zc2m15w11",
+  "rc": 20,
+  "wall": 0.02,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 17239
+ },
+ {
+  "tag": "neg144Zc1m7w11",
+  "rc": 20,
+  "wall": 0.76,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 2114332
+ },
+ {
+  "tag": "neg144Zc2m8w11",
+  "rc": 20,
+  "wall": 0.04,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 140966
+ },
+ {
+  "tag": "neg144Zc1m8w11",
+  "rc": 20,
+  "wall": 21.09,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 72394666
+ },
+ {
+  "tag": "neg144Xc1m11w11",
+  "rc": 20,
+  "wall": 0.72,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 3111128
+ },
+ {
+  "tag": "neg144Zc2m6w11",
+  "rc": 20,
+  "wall": 0.02,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 99458
+ },
+ {
+  "tag": "neg144Xc1m54w11",
+  "rc": 20,
+  "wall": 0.31,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1703898
+ },
+ {
+  "tag": "neg144Zc1m47w11",
+  "rc": 20,
+  "wall": 0.08,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 308177
+ },
+ {
+  "tag": "neg144Xc2m9w11",
+  "rc": 20,
+  "wall": 0.01,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 103302
+ },
+ {
+  "tag": "neg144Xc1m1w11",
+  "rc": 20,
+  "wall": 22.36,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 98204281
+ },
+ {
+  "tag": "neg144Xc1m46w11",
+  "rc": 20,
+  "wall": 0.5,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1384143
+ },
+ {
+  "tag": "neg144Xc1m50w11",
+  "rc": 20,
+  "wall": 1.4,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 4211890
+ },
+ {
+  "tag": "neg144Zc1m13w11",
+  "rc": 20,
+  "wall": 0.72,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 2562484
+ },
+ {
+  "tag": "neg144Xc1m61w11",
+  "rc": 20,
+  "wall": 0.2,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 421130
+ },
+ {
+  "tag": "neg144Xc1m7w11",
+  "rc": 20,
+  "wall": 0.64,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 3332539
+ },
+ {
+  "tag": "neg144Xc1m24w11",
+  "rc": 20,
+  "wall": 3.49,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 12070752
+ },
+ {
+  "tag": "neg144Zc2m7w11",
+  "rc": 20,
+  "wall": 0.02,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 19089
+ },
+ {
+  "tag": "neg144Zc1m39w11",
+  "rc": 20,
+  "wall": 0.34,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 985511
+ },
+ {
+  "tag": "neg144Zc2m9w11",
+  "rc": 20,
+  "wall": 0.02,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 93600
+ },
+ {
+  "tag": "neg144Zc1m30w11",
+  "rc": 20,
+  "wall": 0.26,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1196067
+ },
+ {
+  "tag": "neg144Zc1m36w11",
+  "rc": 20,
+  "wall": 3.77,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 13720248
+ },
+ {
+  "tag": "neg144Xc2m0w11",
+  "rc": 20,
+  "wall": 0.03,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 98757
+ },
+ {
+  "tag": "neg144Zc2m10w11",
+  "rc": 20,
+  "wall": 0.03,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 95474
+ },
+ {
+  "tag": "neg144Zc1m34w11",
+  "rc": 20,
+  "wall": 3.49,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 16782291
+ },
+ {
+  "tag": "neg144Zc1m11w11",
+  "rc": 20,
+  "wall": 1.04,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 2544351
+ },
+ {
+  "tag": "neg144Zc1m56w11",
+  "rc": 20,
+  "wall": 0.74,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 2703437
+ },
+ {
+  "tag": "neg144Xc2m12w11",
+  "rc": 20,
+  "wall": 0.01,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 21169
+ },
+ {
+  "tag": "neg144Xc2m13w11",
+  "rc": 20,
+  "wall": 0.01,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 24975
+ },
+ {
+  "tag": "neg144Xc1m59w11",
+  "rc": 20,
+  "wall": 0.1,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 341536
+ },
+ {
+  "tag": "neg144Zc1m57w11",
+  "rc": 20,
+  "wall": 0.23,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1199845
+ },
+ {
+  "tag": "neg144Zc1m31w11",
+  "rc": 20,
+  "wall": 0.08,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 346753
+ },
+ {
+  "tag": "neg144Zc1m15w11",
+  "rc": 20,
+  "wall": 0.24,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1261947
+ },
+ {
+  "tag": "neg144Xc1m28w11",
+  "rc": 20,
+  "wall": 0.53,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 2582485
+ },
+ {
+  "tag": "neg144Zc1m23w11",
+  "rc": 20,
+  "wall": 0.18,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 997003
+ },
+ {
+  "tag": "neg144Zc1m61w11",
+  "rc": 20,
+  "wall": 0.07,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 319904
+ },
+ {
+  "tag": "neg144Zc1m17w11",
+  "rc": 20,
+  "wall": 1.81,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 7739225
+ },
+ {
+  "tag": "neg144Xc1m27w11",
+  "rc": 20,
+  "wall": 0.33,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1321569
+ },
+ {
+  "tag": "neg144Xc1m31w11",
+  "rc": 20,
+  "wall": 0.08,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 368393
+ },
+ {
+  "tag": "neg144Zc1m22w11",
+  "rc": 20,
+  "wall": 0.73,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 3356240
+ },
+ {
+  "tag": "neg144Zc1m9w11",
+  "rc": 20,
+  "wall": 3.03,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 10675718
+ },
+ {
+  "tag": "neg144Zc1m54w11",
+  "rc": 20,
+  "wall": 0.41,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1139377
+ },
+ {
+  "tag": "neg144Xc1m49w11",
+  "rc": 20,
+  "wall": 0.83,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 3246594
+ },
+ {
+  "tag": "neg144Zc1m14w11",
+  "rc": 20,
+  "wall": 0.69,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 2272795
+ },
+ {
+  "tag": "neg144Xc2m5w11",
+  "rc": 20,
+  "wall": 0.03,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 24182
+ },
+ {
+  "tag": "neg144Xc1m13w11",
+  "rc": 20,
+  "wall": 0.61,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 3126320
+ },
+ {
+  "tag": "neg144Zc1m24w11",
+  "rc": 20,
+  "wall": 2.64,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 7466671
+ },
+ {
+  "tag": "neg144Xc1m57w11",
+  "rc": 20,
+  "wall": 0.34,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 1369802
+ },
+ {
+  "tag": "neg144Zc1m18w11",
+  "rc": 20,
+  "wall": 2.91,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 12694035
+ },
+ {
+  "tag": "neg144Zc1m12w11",
+  "rc": 20,
+  "wall": 1.76,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 8912529
+ },
+ {
+  "tag": "neg144Xc1m21w11",
+  "rc": 20,
+  "wall": 0.59,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 3177073
+ },
+ {
+  "tag": "neg144Zc1m38w11",
+  "rc": 20,
+  "wall": 0.68,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 3348087
+ },
+ {
+  "tag": "neg144Xc1m2w11",
+  "rc": 20,
+  "wall": 22.08,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 115988585
+ }
+]

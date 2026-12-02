@@ -1,0 +1,66 @@
+[
+ {
+  "tag": "leaf192Z_s0",
+  "rc": 20,
+  "wall": 183.38,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 751636595
+ },
+ {
+  "tag": "leaf192Z_s1",
+  "rc": 20,
+  "wall": 25.94,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 93011178
+ },
+ {
+  "tag": "leaf192Z_s2",
+  "rc": 20,
+  "wall": 45.54,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 169589803
+ },
+ {
+  "tag": "leaf192Z_s3",
+  "rc": 20,
+  "wall": 4.82,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 16864486
+ },
+ {
+  "tag": "leaf192Z_s4",
+  "rc": 20,
+  "wall": 18.65,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 96093182
+ },
+ {
+  "tag": "leaf192Z_s5",
+  "rc": 20,
+  "wall": 2.33,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 10049654
+ },
+ {
+  "tag": "leaf192Z_s6",
+  "rc": 20,
+  "wall": 3.21,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 15585147
+ },
+ {
+  "tag": "leaf192Z_s7",
+  "rc": 20,
+  "wall": 0.84,
+  "status": "UNSAT",
+  "drat_verified": true,
+  "drat_bytes": 4045674
+ }
+]

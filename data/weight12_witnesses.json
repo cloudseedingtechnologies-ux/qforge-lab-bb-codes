@@ -1,0 +1,106 @@
+{
+ "144Zwt12": {
+  "tag": "pos144Z_wt12",
+  "rc": 10,
+  "wall": 0.03,
+  "status": "SAT",
+  "support": [
+   0,
+   2,
+   4,
+   18,
+   20,
+   22,
+   36,
+   38,
+   40,
+   54,
+   56,
+   58
+  ],
+  "wt": 12,
+  "independent_check": {
+   "commutes": true,
+   "nontrivial": true,
+   "weight": 12
+  }
+ },
+ "144Xwt12": {
+  "tag": "pos144X_wt12",
+  "rc": 10,
+  "wall": 0.03,
+  "status": "SAT",
+  "support": [
+   1,
+   3,
+   5,
+   18,
+   20,
+   22,
+   37,
+   39,
+   41,
+   54,
+   56,
+   58
+  ],
+  "wt": 12,
+  "independent_check": {
+   "commutes": true,
+   "nontrivial": true,
+   "weight": 12
+  }
+ },
+ "192Zwt16": {
+  "tag": "pos192Z_wt16",
+  "rc": 10,
+  "wall": 7.59,
+  "status": "SAT",
+  "support": [
+   50,
+   54,
+   97,
+   101,
+   112,
+   116,
+   136,
+   140,
+   146,
+   150,
+   178,
+   182
+  ],
+  "wt": 12,
+  "independent_check": {
+   "commutes": true,
+   "nontrivial": true,
+   "weight": 12
+  }
+ },
+ "192Xwt16": {
+  "tag": "pos192X_wt16",
+  "rc": 10,
+  "wall": 0.57,
+  "status": "SAT",
+  "support": [
+   29,
+   39,
+   40,
+   50,
+   63,
+   64,
+   78,
+   125,
+   127,
+   139,
+   160,
+   177
+  ],
+  "wt": 12,
+  "independent_check": {
+   "commutes": true,
+   "nontrivial": true,
+   "weight": 12
+  }
+ }
+}

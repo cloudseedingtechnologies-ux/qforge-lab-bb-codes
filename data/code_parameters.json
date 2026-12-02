@@ -1,0 +1,34 @@
+{
+ "AGY-BB-144-16-12-w8": {
+  "n": 144,
+  "k": 16,
+  "rankHX": 64,
+  "rankHZ": 64,
+  "css": true,
+  "pairing_rank": 16
+ },
+ "AGY-BB-192-24-12-w8": {
+  "n": 192,
+  "k": 24,
+  "rankHX": 84,
+  "rankHZ": 84,
+  "css": true,
+  "pairing_rank": 24
+ },
+ "IBM-Gross-144-12-12 (A=x^3+y+y^2,B=y^3+x+x^2)": {
+  "n": 144,
+  "k": 12,
+  "rankHX": 66,
+  "rankHZ": 66,
+  "css": true,
+  "pairing_rank": 12
+ },
+ "IBM-TwoGross-288-12-18 (A=x^3+y^2+y^7,B=y^3+x+x^2)": {
+  "n": 288,
+  "k": 12,
+  "rankHX": 138,
+  "rankHZ": 138,
+  "css": true,
+  "pairing_rank": 12
+ }
+}
